@@ -4,7 +4,7 @@ A smart and user-friendly deadline management application designed to help users
 
 ## 🌐 Live Demo
 
-🚀 **Visit the Website:** [Panic Mode – Live Website](https://panic-mode-ng7qxgvqk-likhithasrinivas5-1490.vercel.app/)
+🚀 **Visit the Website:** [Panic Mode – Live Website](https://panic-mode-web-seven.vercel.app/)
 
 ## 📌 About the Project
 
